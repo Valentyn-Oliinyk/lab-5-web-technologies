@@ -1,0 +1,33 @@
+{
+  "categoryName": "Модний одяг",
+  "items": [
+    {
+      "id": 201,
+      "name": "Футболка бавовняна",
+      "shortname": "tshirt_cotton",
+      "description": "100% натуральна бавовна, приємна до тіла.",
+      "price": 450
+    },
+    {
+      "id": 202,
+      "name": "Джинси класичні",
+      "shortname": "jeans_classic",
+      "description": "Зручна посадка та якісний денім.",
+      "price": 1200
+    },
+    {
+      "id": 203,
+      "name": "Куртка осіння",
+      "shortname": "jacket_autumn",
+      "description": "Захист від вітру та дощу в холодну пору.",
+      "price": 3000
+    },
+    {
+      "id": 204,
+      "name": "Кросівки Sport",
+      "shortname": "sneakers_sport",
+      "description": "Легкість у кожному кроці для активних людей.",
+      "price": 2200
+    }
+  ]
+}
